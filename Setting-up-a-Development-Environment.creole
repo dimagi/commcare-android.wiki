@@ -56,4 +56,4 @@ In another terrible quirk of the Android libraries we use, commcare-odk requires
 
 = Setting up Build Target =
 
-For CommCare ODK you will want to build to an Android device. If you're having problems with the getting the Android A500 to appear as a valid target in Eclipse check out [[http://www.davinciunltd.com/2011/10/hacking-the-adb-usb-driver-for-acer-a500|this guide]].
+For CommCare ODK you will want to build to an Android device. If you're having problems with the getting the Android A500 to appear as a valid target in Eclipse check out http://www.davinciunltd.com/2011/10/hacking-the-adb-usb-driver-for-acer-a500.
