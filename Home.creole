@@ -1,7 +1,7 @@
 = For Developers = 
 See the [[Setting up a Development Environment|devsetup]] page for instructions.
 
-To communicate with CommCare from other android apps, check out the  [[APIs|Android APIs Page]]
+To communicate with CommCare from other android apps, check out the  [[Android APIs Page|APIs]]
 
 = For Implementers/Users =
 CommCare ODK is the Android implementation of the CommCare client. You can search for it on the Google Play Market ("CommCare ODK") or read more about commcare at http://www.commcarehq.org
