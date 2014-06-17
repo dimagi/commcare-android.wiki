@@ -7,7 +7,7 @@ All of these builds can alternatively be performed with Apache Ant, but only the
 == Configuring CommCare and JavaRosa sources ==
 If you are planning on simply importing these libraries, skip to the next section.
 
-The clearest method of setting up these libraries is to simply follow the j2me client instructions from https://bitbucket.org/commcare/commcare/wiki/devsetup , although that process will involve a great deal of configuration specific to J2ME Environments.
+The clearest method of setting up these libraries is to simply follow the j2me client instructions from https://bitbucket.org/commcare/commcare/wiki/devsetup, although that process will involve a great deal of configuration specific to J2ME Environments.
 
 Alternatively, you can simply follow all of the checkout and library setup instructions from that process, and only import the platform independent eclipse projects into eclipse, which should be the following list
 
