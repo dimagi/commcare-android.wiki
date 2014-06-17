@@ -19,7 +19,7 @@ Alternatively, you can simply follow all of the checkout and library setup instr
 
 If you're following the from-source directions above, skip this section. 
 
-Otherwise, navigate to [[http://build.dimagi.com:250/|the dimagi build server]] find the following projects and download the artifacts associated with the version of CommCare you will be developing from
+Otherwise, navigate to [[the dimagi build server|http://build.dimagi.com:250/]] find the following projects and download the artifacts associated with the version of CommCare you will be developing from
 
 * **CommCare N.M** -> **commcare-libraries.jar**
 * **JavaRosa Core Library - CommCare N.M Fork** -> **javarosa-libraries.jar**
@@ -28,11 +28,11 @@ You'll be including these in the libraries for the android projects.
 
 == Prerequisites ==
 
-First, download and configure the [[http://developer.android.com|Android SDK Environment]] from the Android developer page. A more direct link would be included, but the location changes sufficiently often to make that a bad idea. You should install all APIs, even out of date ones, as most are necessary to build certain parts of the project.
+First, download and configure the [[Android SDK Environment|http://developer.android.com]] from the Android developer page. A more direct link would be included, but the location changes sufficiently often to make that a bad idea. You should install all APIs, even out of date ones, as most are necessary to build certain parts of the project.
 
 Make sure to include the Google API's for the range of devices you want to develop for.
 
-Once you've configured the Android dev environment, download [[https://bitbucket.org/commcare/opendatakit.collect|the OpenDataKit Collect]] library fork and import the project into eclipse. 
+Once you've configured the Android dev environment, download [[the OpenDataKit Collect|https://bitbucket.org/commcare/opendatakit.collect]] library fork and import the project into eclipse. 
 
 By default this project assumes you're compiling javarosa from source. If you're using a library, you should add it to the build path.
 
