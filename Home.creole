@@ -7,4 +7,4 @@ To communicate with CommCare from other android apps, check out the  [[Android A
 CommCare ODK is the Android implementation of the CommCare client. You can search for it on the Google Play Market ("CommCare ODK") or read more about commcare at http://www.commcarehq.org
 
 = Submitting Patches =
-Please review and used the patch process described [[here|https://bitbucket.org/commcare/commcare/wiki/Submitting%20Patches].
+Please review and used the patch process described [[here|https://bitbucket.org/commcare/commcare/wiki/Submitting%20Patches]].
