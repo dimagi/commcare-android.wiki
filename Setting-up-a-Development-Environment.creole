@@ -46,7 +46,7 @@ If you're compiling from source, the project should now be buildable. If you're 
 
 Sometimes the opendatakit.collect library will be imported as ODK Collect (apparently due to Eclipse versioning), breaking the linkage between commcare-odk and collect. You can fix this by opening the build path of the commcare-odk libary, removing the broken reference, and adding a reference to your library.
 
-You will need to add the android-support-v4.jar from the Google SDK - you can read more about this [[http://stackoverflow.com/questions/8543225/android-support-library-v4-getting-the-source-and-attaching-it-to-the-library|here]]. You'll need to import this as an existing project, then add it to commcare-odk's class path.
+You will need to add the android-support-v4.jar from the Google SDK - you can read more about this [[here|http://stackoverflow.com/questions/8543225/android-support-library-v4-getting-the-source-and-attaching-it-to-the-library]]. You'll need to import this as an existing project, then add it to commcare-odk's class path.
 
 Both ODK Collect and commcare-odk need this package - however, you should make sure that the android-support-v4.jar is NOT imported from ODK Collect. This will cause there to be two verisons, causing a crash during runtime and manifesting as a LogCat output mentioning multiple dex libraries.
 
@@ -56,4 +56,4 @@ In another terrible quirk of the Android libraries we use, commcare-odk requires
 
 = Setting up Build Target =
 
-For CommCare ODK you will want to build to an Android device. If you're having problems with the getting the Android A500 to appear as a valid target in Eclipse check out http://www.davinciunltd.com/2011/10/hacking-the-adb-usb-driver-for-acer-a500.
+For CommCare ODK you will want to build to an Android device. If you're having problems with the getting the Android A500 to appear as a valid target in Eclipse check out [[this guide|http://www.davinciunltd.com/2011/10/hacking-the-adb-usb-driver-for-acer-a500]].
