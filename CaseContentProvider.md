@@ -89,7 +89,7 @@ Returns all indices for a specific case
 
 Returns all case attachments (still in flux) associated with a specific case. 
 
- * ```content://org.commcare.dalvik/casedb/attachment/CASE_ID```
+ * `content://org.commcare.dalvik/casedb/attachment/CASE_ID`
 
 | column | required | description |
 | ------ | -------- |
