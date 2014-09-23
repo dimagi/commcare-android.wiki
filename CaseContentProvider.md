@@ -26,13 +26,13 @@ Currently all CommCare content providers are **Read Only**. The databases cannot
 
 The base and content authority of CommCare provider requests is
 
-```content://org.commcare.dalvik/```
+`content://org.commcare.dalvik/`
 
 ## Permissions ##
 
 External applications should implement the permission
 
-```org.commcare.dalvik.provider.cases.read```
+`org.commcare.dalvik.provider.cases.read`
 
 in order to permit them to access case data through this API.
 
@@ -44,8 +44,8 @@ It will be helpful to refer to the [internal CaseDB XML provider](https://bitbuc
 
 Provides a listing of all cases in the system, along with their metadata. Essentially returns all of the named attributes for a case (case_type, date_opened, etc) in columns. 
 
- * ```content://org.commcare.dalvik/casedb/case``` 
-   * ```content://org.commcare.dalvik/casedb/case/CASE_ID```
+ * `content://org.commcare.dalvik/casedb/case`
+   * `content://org.commcare.dalvik/casedb/case/CASE_ID`
 
 Response content
 
