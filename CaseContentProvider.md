@@ -93,8 +93,8 @@ Returns all case attachments (still in flux) associated with a specific case.
 
 | column | required | description |
 | ------ | -------- |
-| case_id | yes | 
-| attachment_id | yes |
+| case_id | yes | |
+| attachment_id | yes | |
 | attachment_type | no | (potential) Content type for the attachment |
 | value | yes | The body of the attachment (This will be very large and should be requested manually) |
 
