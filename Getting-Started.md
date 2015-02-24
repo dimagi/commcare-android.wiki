@@ -51,7 +51,7 @@ Now we need to configure our external library dependencies into the project
 * Choose the default for all other options
 * Click "+" again and choose to import module, this time selecting the `commcare` clone
 * You will need to import both the "commcare\backend\src" directory and the "commcare\cases\src" directory
-
+* commcare\backend depends on both commcare\cases and javarosa\core. commcare\cases depends on javarosa\core. These dependencies will need to be added as dependency Modules to these Modules under the Project Settings page
 ## Configuring the CommCare Build
 
 
