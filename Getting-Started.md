@@ -18,7 +18,7 @@ Download the latest version of [Android Studio](http://developer.android.com/sdk
 * Direct Android Studio to the previously cloned `commcare-odk` root download folder
 * Choose to Create module from existing sources
 * Accept all of the default options for the rest of the questions
-* #Except DO NOT# import the commcare-odk/test-app/android-support-v4.jar as a lib
+* **EXCEPT DO NOT** import the commcare-odk/test-app/android-support-v4.jar as a lib
 * Open the Project Settings for this project and make sure you are targeting the Google APIs, not Android
 
 At this point Android Studio should display your project under the Project settings on the left pane.
