@@ -3,7 +3,9 @@
 As of July 23rd 2015, all Dimagi mobile devs build CommCareODK using Android Studio and its Gradle automation framework.
 
 ## Prerequisites
+
 The most recent version of [Android Studio](https://developer.android.com/sdk/index.html)
+
 [Android API 22](https://developer.android.com/about/versions/android-5.1.html) (Lollipop) via the Android SDK manager within Android Studio
 
 ## Repositories
