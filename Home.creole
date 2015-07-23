@@ -1,6 +1,6 @@
 = For Developers = 
 
-See [[https://github.com/dimagi/commcare-odk/wiki/Building-CommCareODK-with-Android-Studio-and-Gradle|Building CommCareODK with Android Studio and Gradle]] for the most up to date instructions. 
+See [[Building CommCareODK with Android Studio and Gradle|https://github.com/dimagi/commcare-odk/wiki/Building-CommCareODK-with-Android-Studio-and-Gradle]] for the most up to date instructions. 
 
 See the [[Setting up a Development Environment|devsetup]] page for now-deprecated instructions on installation using Eclipse and Ant. 
 
