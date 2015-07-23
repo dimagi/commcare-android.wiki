@@ -16,10 +16,15 @@ Clone [javarosa](https://github.com/dimagi/javarosa/) into the same directory
 You should have commcare-odk, commcare, and javarosa directories at the same top-level folder
 
 ## Importing the Project
+
 Open Android Studio
+
 Select "Import project (Eclipse ADT, Gradle, etc)
+
 Select the commcare-odk folder
+
 Select "OK" when asked if you want to use the current Gradle
+
 You may be prompted with an error concerning android-support.v4 - select the "Sync now" option in Android studio and this should be resolved.
 
 You should now be able to build and run CommCareODK
