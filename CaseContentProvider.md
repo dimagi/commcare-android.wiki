@@ -26,7 +26,7 @@ Currently all CommCare content providers are **Read Only**. The databases cannot
 
 The base and content authority of CommCare provider requests is
 
-`content://org.commcare.dalvik/`
+`content://org.commcare.dalvik.case/`
 
 ## Permissions ##
 
@@ -44,8 +44,8 @@ It will be helpful to refer to the [internal CaseDB XML provider](https://bitbuc
 
 Provides a listing of all cases in the system, along with their metadata. Essentially returns all of the named attributes for a case (case_type, date_opened, etc) in columns. 
 
- * `content://org.commcare.dalvik/casedb/case`
-   * `content://org.commcare.dalvik/casedb/case/CASE_ID`
+ * `content://org.commcare.dalvik.case/casedb/case`
+   * `content://org.commcare.dalvik.case/casedb/case/CASE_ID`
 
 Response content
 
@@ -63,7 +63,7 @@ Response content
 
 Returns the key/value pairs of all data for a specific case
 
- * ```content://org.commcare.dalvik/casedb/data/CASE_ID``` 
+ * ```content://org.commcare.dalvik.case/casedb/data/CASE_ID``` 
 
 | column | required |
 | ------ | -------- |
@@ -75,7 +75,7 @@ Returns the key/value pairs of all data for a specific case
 
 Returns all indices for a specific case
 
- * ```content://org.commcare.dalvik/casedb/index/CASE_ID```
+ * ```content://org.commcare.dalvik.case/casedb/index/CASE_ID```
 
 | column | required |
 | ------ | -------- |
@@ -89,7 +89,7 @@ Returns all indices for a specific case
 
 Returns all case attachments (still in flux) associated with a specific case. 
 
- * `content://org.commcare.dalvik/casedb/attachment/CASE_ID`
+ * `content://org.commcare.dalvik.case/casedb/attachment/CASE_ID`
 
 | column | required | description |
 | ------ | -------- |
