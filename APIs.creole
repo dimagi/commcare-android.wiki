@@ -1,6 +1,6 @@
- = CommCare ODK API's =
+ = CommCare Android API's =
 
-The goal in CommCare ODK's development is to make as much of the data and workflow available using standard Android API interfaces. This goal is weighed against the importance of securing the data on the device when determining on what schedule to develop and roll out API's.
+The goal in CommCare Android development is to make as much of the data and workflow available using standard Android API interfaces. This goal is weighed against the importance of securing the data on the device when determining on what schedule to develop and roll out API's.
 
  * [[Workflow Intent API|ApiWorkflowIntent]] - For starting up a CommCare workflow from another app
  * [[Key Exchange API|KeyExchangeAPI]] - For trading keys to gain access to secure signalling functions
