@@ -6,5 +6,5 @@ The goal in CommCare Android development is to make as much of the data and work
  * [[Key Exchange API|KeyExchangeAPI]] - For trading keys to gain access to secure signalling functions
  * [[Remote Signaling API|ApiRemoteSignaling]] - For triggering non-ui CommCare functionality from another app
  * [[Broadcast Event API|ApiBroadcastEvents]] - For receiving events from CommCare
- * [[ODK Activity Callout|ODKActivityCallout]] - How CommCare's OpenDataKitCollect creates requests from its activities
+ * [[Activity Callout|ODKActivityCallout]] - How CommCare creates requests from its activities
  * [[Case Data Content Provider API|CaseContentProvider]] - Reading Case data from CommCare in another application
