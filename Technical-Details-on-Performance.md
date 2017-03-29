@@ -1,5 +1,3 @@
-# Notes and Details on Performance
-
 This page contains some details which outline some of the work any thought that has gone into performance of the platform. It is not a comprehensive view, but should provide a high level outline for how performance has been designed and what is important to know when attempting to improve or analyse performance.
 
 ## Things to Know
