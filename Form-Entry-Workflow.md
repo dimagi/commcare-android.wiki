@@ -1,6 +1,4 @@
 # Workflow Intent #
- 
-**NOTE: This API is currently only for testing and shouldn't be considered available for long-term support. It is only available on CCODK2.1+**
 
 Android applications can load CommCare to begin entering a form or selecting a case then a form by providing a serialized "session" to a CommCare intent containing the relevant details for the launch that is being processed.
 
