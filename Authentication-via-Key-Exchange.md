@@ -1,6 +1,4 @@
 # Key Exchange API #
- 
-**NOTE: This API is currently only for testing and shouldn't be considered available for long-term support. It is only available on CCODK2.4+**
 
 In order to use some API's, CommCare requires you to perform an authenticated exchange to hand off keys to secure potentially sensitive information
 
