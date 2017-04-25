@@ -1,16 +1,12 @@
-# ODK Activity Callout #
+# CommCare Intent Callout Callout #
  
-**NOTE: This API is currently only for testing and shouldn't be considered available for long-term support. It is only available on CCODK2.0+(For basic callouts) and CCODK2.6+ (For structured responses)**
-
-OpenDataKit collect supports calling out to an intent on the filesystem and receiving a result from an activity which handles that intent.
-
-CommCareODK expands on this capability and supports passing arguments from the current form context, passing encryption keys to ensure that data is not stored unencrypted to the filesystem, and receiving structured responses which can be integrated back into the form.
+CommCare supports calling out to an intent on the filesystem and receiving a result from an activity which handles that intent. Further, CommCare expands on this capability and supports passing arguments from the current form context, passing encryption keys to ensure that data is not stored unencrypted to the filesystem, and receiving structured responses which can be integrated back into the form.
 
 You can configure your application to receive these callouts and create and return structured data to a form upon request.
 
-## CommCareODK Form Structure##
+## CommCare Form Structure##
 
-CommCareODK allows for the definition of an arbitrary number of ```intent``` element declarations in the head of a document declaration. These elements have the following structure 
+CommCare allows for the definition of an arbitrary number of ```intent``` element declarations in the head of a document declaration. These elements have the following structure 
 
 
 
@@ -67,4 +63,4 @@ and/or
 
 ## Bundle Response Parsing ##
 
-Upon receiving a bundle response, ODK will retrieve the intent callout and iterate through the ```<response>``` definitions one by one. For each, it will convert the string response into the appropriate datatype for the node's binding and set the value. If the node is bound to a binary value (Image, audio file, etc), ODK will interpret the response value as a file path, and will copy the file into the appropriate location as if it were captured live (by the camera, sound recorder, etc).
+Upon receiving a bundle response, CommCare will retrieve the intent callout and iterate through the ```<response>``` definitions one by one. For each, it will convert the string response into the appropriate datatype for the node's binding and set the value. If the node is bound to a binary value (Image, audio file, etc), CommCare will interpret the response value as a file path, and will copy the file into the appropriate location as if it were captured live (by the camera, sound recorder, etc).
