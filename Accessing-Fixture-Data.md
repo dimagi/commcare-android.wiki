@@ -1,4 +1,4 @@
-# Case Content Provider API #
+# Fixture Content Provider API #
 
 Android applications that have the appropriate permissions can read data from the fixture database of the currently logged in CommCare user.
 
@@ -62,32 +62,5 @@ Returns the raw XML for a fixture with the given instance ID.
 | id | yes | 
 | instance_id | yes |
 | content | yes | 
-
-### Case Index Listing ###
-
-Returns all indices for a specific case
-
- * ```content://org.commcare.dalvik.case/casedb/index/CASE_ID```
-
-| column | required |
-| ------ | -------- |
-| case_id | yes | 
-| index_id | yes |
-| case_type | yes | 
-| value | yes | 
-
-
-### Case Attachment Listing ###
-
-Returns all case attachments (still in flux) associated with a specific case. 
-
- * `content://org.commcare.dalvik.case/casedb/attachment/CASE_ID`
-
-| column | required | description |
-| ------ | -------- |
-| case_id | yes | |
-| attachment_id | yes | |
-| attachment_type | no | (potential) Content type for the attachment |
-| value | yes | The body of the attachment (This will be very large and should be requested manually) |
 
 Note that the value returned is the full body of the attachment, which means this API is only viable for communicating with attachments that are not particularly large, depending on the amount of memory on the device.
