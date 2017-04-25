@@ -9,7 +9,7 @@ In order to use this API, you'll need
 
 ## Workflow ##
 
-Calling applications will request an intent for a response. CommCare will inform the user that your application has requested the ability to communicate securely and prompt the user to accept. If the user accepts, the calling application will receive a success response with a payload containing a private key. You can use this key with the [[ApiRemoteSignaling| Remote Signaling API]] to send CommCare information securely.
+Calling applications will request an intent for a response. CommCare will inform the user that your application has requested the ability to communicate securely and prompt the user to accept. If the user accepts, the calling application will receive a success response with a payload containing a private key. You can use this key with the [[Remote Signaling API| Remote Signaling API]] to send CommCare information securely.
 
 ## Calling Intent Details ##
 
