@@ -1,8 +1,6 @@
 # Remote Signaling API #
  
-**NOTE: This API is currently only for testing and shouldn't be considered available for long-term support. It is only available on CCODK2.4+**
-
-Android applications which have exchanged keys with CommCare can signal for CommCareODK to perform certain actions using BroadcastIntents.
+Android applications which have exchanged keys with CommCare can signal for CommCare to perform certain actions using BroadcastIntents.
 
 ## Prerequisites ##
 
