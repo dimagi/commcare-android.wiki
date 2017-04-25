@@ -2,7 +2,7 @@
 
 See [[the repository's landing page|https://github.com/dimagi/commcare-android]] for the most up to date instructions on building CommCare locally. 
 
-To communicate with CommCare from other android apps, check out the options in the right hand sidebar.
+To communicate with CommCare from other Android apps, check out the options in the right hand sidebar.
 
 = For Implementers/Users =
 CommCare Android is the Android implementation of the CommCare client. You can search for it on the Google Play Market ("CommCare") or read more about commcare at http://www.commcarehq.org
