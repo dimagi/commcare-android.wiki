@@ -1,7 +1,5 @@
 # Broadcast Event API #
  
-**NOTE: This API is currently only for testing and shouldn't be considered available for long-term support. It is only available on CCODK2.16+**
-
 For applications which are utilizing CommCare's internal API's, CommCare signals certain events through Broadcast Notifications on the device. Any application can receive these events regardless of their permissions status re:CommCare permissions, etc.
 
 ## Prerequisites ##
