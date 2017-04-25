@@ -1,8 +1,6 @@
 # Case Content Provider API #
- 
-**NOTE: This API is currently only for testing and shouldn't be considered available for long-term support. It is only available on CCODK2.11(proposed)+**
 
-Android applications who have the appropriate permissions can read data from the casedb of the currently logged in CommCare user.
+Android applications that have the appropriate permissions can read data from the case database of the currently logged in CommCare user.
 
 The android "permissions" and content provider API's are not sufficient to prevent unauthorized access to data in a number of circumstances. The manner in which this is protected by this API is still ongoing.
 
