@@ -1,13 +1,11 @@
 = For Developers = 
 
-See [[Building CommCareODK with Android Studio and Gradle|https://github.com/dimagi/commcare-odk/wiki/Building-CommCareODK-with-Android-Studio-and-Gradle]] for the most up to date instructions. 
-
-See the [[Setting up a Development Environment|devsetup]] page for now-deprecated instructions on installation using Eclipse and Ant. 
+See [[the repository's landing page|https://github.com/dimagi/commcare-android]] for the most up to date instructions on building CommCare locally. 
 
 To communicate with CommCare from other android apps, check out the  [[Android APIs Page|APIs]]
 
 = For Implementers/Users =
-CommCare ODK is the Android implementation of the CommCare client. You can search for it on the Google Play Market ("CommCare ODK") or read more about commcare at http://www.commcarehq.org
+CommCare Android is the Android implementation of the CommCare client. You can search for it on the Google Play Market ("CommCare") or read more about commcare at http://www.commcarehq.org
 
 = Submitting Patches =
 Please review and used the patch process described [[here|https://github.com/dimagi/commcare/wiki/Submitting-Patches]].
