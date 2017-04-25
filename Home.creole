@@ -5,7 +5,7 @@ See [[the repository's landing page|https://github.com/dimagi/commcare-android]]
 To communicate with CommCare from other Android apps, check out the options in the right hand sidebar.
 
 = For Implementers/Users =
-CommCare Android is the Android implementation of the CommCare client. You can search for it on the Google Play Market ("CommCare") or read more about commcare at http://www.commcarehq.org
+CommCare Android is the Android implementation of the CommCare client. You can search for it on the Google Play Market ("CommCare") or read more about CommCare at [[CommCareHQ|http://www.commcarehq.org]].
 
 = Submitting Patches =
 Please review and used the patch process described [[here|https://github.com/dimagi/commcare/wiki/Submitting-Patches]].
