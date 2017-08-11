@@ -6,7 +6,7 @@ CommCare HQ exposes a "heartbeat" endpoint which a client can ping in order to e
 
 URL: https://{www/india/staging/cas}.commcarehq.org/a/{domain_name}/phone/heartbeat/{hq_app_version_id}/
 
-Request type: POST
+Request type: GET
 
 The mobile client can communicate the following pieces of information to the server via URL parameters:
 * app_id _(*required)_ -- The ID of the CommCare application currently installed on the client
