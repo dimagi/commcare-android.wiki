@@ -8,6 +8,8 @@ URL: https://{www/india/staging/cas}.commcarehq.org/a/{domain_name}/phone/heartb
 
 Request type: GET
 
+Authentication required?: Yes
+
 The mobile client can communicate the following pieces of information to the server via URL parameters:
 * app_id _(*required)_ -- The ID of the CommCare application currently installed on the client
 * app_version -- The version (a.k.a build number) of the currently-installed CommCare app 
