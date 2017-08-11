@@ -27,5 +27,5 @@ The server's response will be a JSON object of the following format:
 
 where:
 
-* app_id is the ID of the CommCare application currently installed on the client
-* latest_apk_version and latest_ccz_version, if present and contain a value for "value", communicate to the client that the user should be prompted to update to that version of the CommCare binary or application .ccz, respectively
+* "app_id" is the ID of the CommCare application currently installed on the client
+* "latest_apk_version" and "latest_ccz_version", if present and contain a value for "value", communicate to the client that the user should be prompted to update to that version of the CommCare binary or application .ccz, respectively
