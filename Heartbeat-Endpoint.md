@@ -9,7 +9,7 @@ URL: https://{www/india/staging/cas}.commcarehq.org/a/{domain_name}/phone/heartb
 Request type: POST
 
 The mobile client can communicate the following pieces of information to the server via URL parameters:
-* app_version **(required)**-- The version (a.k.a build number) of the currently-installed CommCare app 
+* app_version **(*required)**-- The version (a.k.a build number) of the currently-installed CommCare app 
 * cc_version -- The version of the current CommCare binary on the client
 * num_quarantined_forms -- The number of forms on the client that are in "quarantine"
 * num_unsent_forms -- The number of completed forms on the client that have not yet been sent to the server
