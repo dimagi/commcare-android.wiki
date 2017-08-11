@@ -1,14 +1,18 @@
 # Heartbeat Endpoint #
-CommCare HQ exposes a "heartbeat" endpoint which the mobile client can ping in order to exchange information about the current state of the application on the device, and on the server. 
+
+CommCare HQ exposes a "heartbeat" endpoint which a client can ping in order to exchange information with the server about the current state of the currently-installed CommCare application
 
 ## Request Format ##
+
 URL: https://{www/india/staging/cas}.commcarehq.org/a/{domain_name}/phone/heartbeat/{hq_app_version_id}/
+
 Request type: POST
-Accepted parameters:
-* app_version
-* cc_version
-* num_quarantined_forms
-* num_unsent_forms
-* last_sync_time
+
+The mobile client can communicate the following pieces of information to the server via URL parameters:
+* app_version -- The version (a.k.a build number) of the currently-installed CommCare app
+* cc_version -- The version of the current CommCare binary on the client
+* num_quarantined_forms -- The number of forms on the client that are in "quarantine"
+* num_unsent_forms -- The number of completed forms on the client that have not yet been sent to the server
+* last_sync_time -- The last time that the client synced its data with the server
 
 ## Response Format ##
