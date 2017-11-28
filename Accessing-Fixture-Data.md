@@ -22,9 +22,9 @@ Currently all CommCare content providers are **Read Only**. The databases cannot
 
 ## Content URI Structure ##
 
-The base and content authority of CommCare provider requests is
+The base and content authority of CommCare fixture provider requests is
 
-`content://org.commcare.dalvik.case/`
+`content://org.commcare.dalvik.fixture/`
 
 ## Permissions ##
 
