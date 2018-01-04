@@ -2,7 +2,7 @@
 
 See [[the repository's landing page|https://github.com/dimagi/commcare-android]] for the most up to date instructions on building CommCare locally. 
 
-For a technical outline of the CommCare Android system and its components, see the [[https://docs.google.com/document/d/1mr7MRboYGtsKKL9LMG-ZuBpYy10JLHzznIKVO32QRM8/edit?usp=sharing|overview doc]]
+For a technical outline of the CommCare Android system and its components, see the [[overview doc|https://docs.google.com/document/d/1mr7MRboYGtsKKL9LMG-ZuBpYy10JLHzznIKVO32QRM8/edit?usp=sharing]]
 
 To communicate with CommCare from other Android apps, check out the options in the right hand sidebar.
 
