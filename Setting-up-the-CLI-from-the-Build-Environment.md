@@ -61,6 +61,7 @@ Alternatively you can pass a url to a .ccz file, but note that it must be a dire
 
 To obtain a ccz image for an app hosted on an installation of CommCare HQ, you can use the following [Bookmarklet](https://en.wikipedia.org/wiki/Bookmarklet) while you are in the App Builder for the app you want to download.
 
-`javascript:(function(){ var url = window.location.href;var re = /(^[^\/]*\/\/[^\/]*\/)a\/([^\/]*)\/.*view\/([^\/]+)[\/]*.*$/ig;var pieces = re.exec(url);if(pieces != null) { window.prompt("Copy/Paste the URL below", pieces[1] + "a/" + pieces[2] + "/apps/api/download_ccz/?app_id=" + pieces[3] + "#hack=commcare.ccz"); }})();
-`
+```
+javascript:(function(){ var url = window.location.href;var re = /(^[^\/]*\/\/[^\/]*\/)a\/([^\/]*)\/.*view\/([^\/]+)[\/]*.*$/ig;var pieces = re.exec(url);if(pieces != null) { window.prompt("Copy/Paste the URL below", pieces[1] + "a/" + pieces[2] + "/apps/api/download_ccz/?app_id=" + pieces[3] + "#hack=commcare.ccz"); }})();
+```
 This will produce a URL which can be used to grab the latest saved copy of the application.
