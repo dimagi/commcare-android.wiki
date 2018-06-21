@@ -1,10 +1,12 @@
 # Case Content Provider API #
 
-**NOTE: Many of these functions are more easily accessible via the [support library](https://github.com/dimagi/commcare-support-library#cases).**
-
 Android applications that have the appropriate permissions can read data from the case database of the currently logged in CommCare user.
 
 The android "permissions" and content provider API's are not sufficient to prevent unauthorized access to data in a number of circumstances. The manner in which this is protected by this API is still ongoing.
+
+## Support Library ##
+
+**Many of these functions are more easily accessible via the [support library](https://github.com/dimagi/commcare-support-library#cases).**
 
 ## Prerequisites ##
 
