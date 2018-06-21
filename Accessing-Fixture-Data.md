@@ -4,6 +4,10 @@ Android applications that have the appropriate permissions can read data from th
 
 The android "permissions" and content provider API's are not sufficient to prevent unauthorized access to data in a number of circumstances. The manner in which this is protected by this API is still ongoing.
 
+## Support Library ##
+
+**Many of these functions are more easily accessible via the [support library](https://github.com/dimagi/commcare-support-library#fixtures).**
+
 ## Prerequisites ##
 
 In order to use this API, you'll need
