@@ -40,7 +40,7 @@ in order to permit them to access case data through this API.
 
 ## Available Providers ##
 
-It will be helpful to refer to the [internal CaseDB XML provider](https://bitbucket.org/commcare/commcare/wiki/casedb) when describing what information is made available by each provider
+It will be helpful to refer to the [internal CaseDB XML provider](https://github.com/dimagi/commcare-core/wiki/casedb) when describing what information is made available by each provider
 
 ### Case Metadata Listing ###
 
