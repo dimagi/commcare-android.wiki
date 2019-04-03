@@ -4,7 +4,7 @@ CommCare supports calling out to an intent on the filesystem and receiving a res
 
 You can configure your application to receive these callouts and create and return structured data to a form upon request.
 
-## CommCare Form Structure##
+## CommCare Form Structure ##
 
 CommCare allows for the definition of an arbitrary number of ```intent``` element declarations in the head of a document declaration. These elements have the following structure 
 
