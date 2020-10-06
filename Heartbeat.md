@@ -13,6 +13,7 @@ A Heartbeat request sends the follwing info to the server as HTTP request parame
 5. `last_sync_time`: Time at which user last synced
 6. `current_drift`: Current time drift which is the difference between server time and current phone time 
 7. `max_drift_since_last_heartbeat`: Max time drift since last hearbeat which is the maximum time difference ever ecountered between phone and server time after the last hearbeat
+8. `app_id`: The ID of the CommCare application currently installed on the client
 
 
 In turn, Heartbeat receives following info from the server in response - 
@@ -29,6 +30,7 @@ CommCare Android can then use this info to prompt the user to update to latest v
   "app_id": ""
 }
 ````
+where "app_id" is always copied directly from the app_id HTTP param included in the request
 
 Heartbeat can also used as a support mechanism to force certain actions on mobile for eg. on recieving a json key value pair as `"force_logs":true` in response , CommCare Android can fire up a forced log submission uploading the local device logs to the server.
 
