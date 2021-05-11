@@ -7,7 +7,7 @@ Android applications which have exchanged keys with CommCare can signal for Comm
 In order to use this API, you'll need
 
  * An application installed in CommCare
- * An encryption key and a key id that you got from the [Key Exchange API](KeyExchangeApi)
+ * An encryption key and a key id that you got from the [Key Exchange API](Authentication-via-Key-Exchange)
 
 ## Workflow ##
 
