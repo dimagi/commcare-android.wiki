@@ -8,3 +8,5 @@ sendBroadcast(i);
 ````
 
 To be able to fire this broadcast, your app needs to request for the permission `org.commcare.dalvik.permission.COMMCARE_LOGOUT`. This is a dangerous permission and hence must be requested at the runtime. Refer to Android docs on [requesting runtime permissions](https://developer.android.com/training/permissions/requesting) for more details. 
+
+This change is only implemented in CommCare version 2.52 and above. 
