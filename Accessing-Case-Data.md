@@ -94,7 +94,7 @@ Returns all case attachments (still in flux) associated with a specific case.
  * `content://org.commcare.dalvik.case/casedb/attachment/CASE_ID`
 
 | column | required | description |
-| ------ | -------- |
+| ------ | -------- | ----------- |
 | case_id | yes | |
 | attachment_id | yes | |
 | attachment_type | no | (potential) Content type for the attachment |
