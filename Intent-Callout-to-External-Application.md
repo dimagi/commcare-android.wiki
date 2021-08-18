@@ -42,7 +42,7 @@ A question can perform an intent callout by being defined with the appropriate d
 
 ## External Application Callout ##
 
-When OpenDataKitCollect makes an intent callout using an ```<intent>``` declaration, it will use the following intent structure:
+When CommCare makes an intent callout using an ```<intent>``` declaration, it will use the following intent structure:
 
 **Action: Defined by ```<intent>``` attribute ```class```** 
 
