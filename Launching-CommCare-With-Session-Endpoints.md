@@ -2,7 +2,7 @@ Android applications can launch a particular screen in CommCare using the sessio
 
 ## Prerequisites ##
 In order to use this API, you'll need
-* An CommCare application installed on CommCare 2.50 and above
+* An CommCare application installed on CommCare 2.51 and above
 * For an user to be currently logged in CommCare
 * The installed CommCare app to define a [session endpoint](https://github.com/dimagi/commcare-core/wiki/Suite20#endpoints) for the screen that we want to launch. 
 
