@@ -25,7 +25,7 @@ Calling applications will request an intent for a response. CommCare will inform
  * ```commcare_sharing_key_payload```[```byte[]```] - An RSA public key that you can use to encrypt data that you submit to CommCare in the future
 
 
-**Example Code** 
+## Example Code ##
 
 * Callout to CommCare to get the public key - 
 
