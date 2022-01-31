@@ -42,9 +42,9 @@ Note that this login will only work _locally_. That is to say: The user needs to
 ````
 Intent intent = new Intent("org.commcare.dalvik.api.action.ExternalAction");
 intent.putExtra("commcareaction","login");
-intent.putExtra("commcare_sharing_key_id", commcareSharingKeyId);
-intent.putExtra("username","shubham");
-intent.putExtra("password","test");
+intent.putExtra("commcare_sharing_key_id", ccSharingKeyId);
+intent.putExtra("username",ccUsername);
+intent.putExtra("password",ccPassword);
 intent.setComponent(new ComponentName("org.commcare.dalvik",
                         "org.commcare.provider.ExternalApiReceiver"));
 sendBroadcast(intent);
