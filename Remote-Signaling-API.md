@@ -37,6 +37,19 @@ The action you are signalling comes as packed in the Bundle you pass with the ca
 
 Note that this login will only work _locally_. That is to say: The user needs to have logged into CommCare before through the application and have all credentials, etc already synced to your device
 
+**Sample Code**
+
+````
+Intent intent = new Intent("org.commcare.dalvik.api.action.ExternalAction");
+intent.putExtra("commcareaction","login");
+intent.putExtra("commcare_sharing_key_id", commcareSharingKeyId);
+intent.putExtra("username","shubham");
+intent.putExtra("password","test");
+intent.setComponent(new ComponentName("org.commcare.dalvik",
+                        "org.commcare.provider.ExternalApiReceiver"));
+sendBroadcast(intent);
+````
+
  * Sync (```commcareaction->sync```)
 
 ## Encryption Details ##
