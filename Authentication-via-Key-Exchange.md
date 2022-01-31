@@ -24,6 +24,33 @@ Calling applications will request an intent for a response. CommCare will inform
  * ```commcare_sharing_key_id```[```string```] - An id that you should send with signalling requests to identify that data was encrypted with your key
  * ```commcare_sharing_key_payload```[```byte[]```] - An RSA public key that you can use to encrypt data that you submit to CommCare in the future
 
+
+**Example Code** 
+
+* Callout to CommCare to get the public key - 
+
+````
+Intent intent = new Intent("org.commcare.dalvik.action.CommCareKeyAccessRequest");
+startActivityForResult(intent, KEY_INTENT_REQUEST_CODE); 
+````
+
+* Get the key from callout response - 
+
+````
+@Override
+protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+    super.onActivityResult(requestCode, resultCode, data);
+    if (requestCode == KEY_INTENT_REQUEST_CODE) {
+        if (resultCode == Activity.RESULT_OK) {
+            String ccKey = data.getExtras().getString("commcare_sharing_key_id");
+            // store the key for future usage in CC callouts
+        } else {
+            // User didn't grant access, show a relevant message to the user
+        }
+    }
+}
+````
+
 ## Data Format Details ##
 
 RSA public keys are exchanged as X.509 encoded bytes.
