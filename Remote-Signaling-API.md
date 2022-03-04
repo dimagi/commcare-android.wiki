@@ -37,11 +37,11 @@ The action you are signalling comes as packed in the Bundle you pass with the ca
 
 Note that this login will only work _locally_. That is to say: The user needs to have logged into CommCare before through the application and have all credentials, etc already synced to your device
 
+ * Sync (```commcareaction->sync```)
+
 **Sample Code**
 
 An example of this implementation is maintained in the [code here](https://github.com/dimagi/commcare-tester-app/blob/2891bc139d1f443309919d6a2402eca4bd79e033/src/com/dimagi/test/external/ExternalAppActivity.java)
-
- * Sync (```commcareaction->sync```)
 
 ## Encryption Details ##
 
