@@ -39,16 +39,7 @@ Note that this login will only work _locally_. That is to say: The user needs to
 
 **Sample Code**
 
-````
-Intent intent = new Intent("org.commcare.dalvik.api.action.ExternalAction");
-intent.putExtra("commcareaction","login");
-intent.putExtra("commcare_sharing_key_id", ccSharingKeyId);
-intent.putExtra("username",ccUsername);
-intent.putExtra("password",ccPassword);
-intent.setComponent(new ComponentName("org.commcare.dalvik",
-                        "org.commcare.provider.ExternalApiReceiver"));
-sendBroadcast(intent);
-````
+An example of this implementation is maintained in the [code here](https://github.com/dimagi/commcare-tester-app/blob/2891bc139d1f443309919d6a2402eca4bd79e033/src/com/dimagi/test/external/ExternalAppActivity.java)
 
  * Sync (```commcareaction->sync```)
 
