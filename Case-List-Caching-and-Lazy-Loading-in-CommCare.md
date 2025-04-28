@@ -1,5 +1,3 @@
-# Case List Caching and Lazy Loading in CommCare
-
 ## Introduction
 
 This document provides an in-depth technical overview of the Case List Caching and Lazy Loading feature implemented in CommCare. It aims to guide developers through the architecture, flow, and technical nuances of the feature, ensuring a clear understanding for future development and maintenance.
